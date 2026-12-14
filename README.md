@@ -27,11 +27,13 @@
 - **Tools:** Git, GitHub, VS Code,VirtualBox
 
   
+
 ### 💻 Languages and Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,nodejs,express,mongodb,aws,git,github,vscode" />
-</p>
+![My Skills](https://skillicons.dev/icons?i=java,python,html,css,js,nodejs,express,mongodb,aws,git,github,vscode)
+
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+
 
 
 ### 🚀 Featured Projects
