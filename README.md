@@ -26,6 +26,14 @@
 - **Database:** MongoDB, SQL
 - **Tools:** Git, GitHub, VS Code,VirtualBox
 
+  
+### 💻 Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,nodejs,express,mongodb,aws,git,github,vscode" />
+</p>
+
+
 ### 🚀 Featured Projects
 
 - [Personal Portfolio](https://github.com/SakshiBhalekar/portfolio)
